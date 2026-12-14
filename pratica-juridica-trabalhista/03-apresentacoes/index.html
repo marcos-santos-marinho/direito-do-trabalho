@@ -122,7 +122,7 @@
     text-transform:uppercase;
   }
   thead th{ padding-block:10px; }
-  thead th:first-child{ width:29%; }
+  thead th:first-child{ width:30.5%; }
   thead th:last-child{ width:1%; text-align:right; }
   tbody th, tfoot th{ font:600 1.0625rem/1.35 var(--display); }
   tbody td{ color:var(--ink-soft); }
@@ -222,6 +222,13 @@
   @media screen and (max-width:26rem){
     .actions{ gap:10px; }
     .btn{ width:100%; }
+  }
+  @media screen and (max-width:19rem){
+    .wrap{ padding-inline:12px; }
+    h1{ font-size:clamp(1.5rem,11.5vw,2.1875rem); }
+    .item{ grid-template-columns:2rem minmax(0,1fr); }
+    .item-text{ padding-inline:9px; }
+    .item::after{ display:none; }
   }
   @media (prefers-reduced-motion:no-preference){
     .btn, .item, .item-num, .back{ transition:background-color .2s, border-color .2s, color .2s; }
