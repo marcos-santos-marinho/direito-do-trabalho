@@ -1,427 +1,386 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>03. Apresentações</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>03. Apresentações | Prática Jurídica Trabalhista</title>
+<meta name="description" content="Precedentes do STF na área trabalhista. Consulte os materiais do seu grupo, os critérios de avaliação e os dez casos para apresentação.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
 <style>
-  *{ box-sizing:border-box; margin:0; padding:0; }
-  html{ scroll-behavior:smooth; }
-
-  body{
-    font-family:"Inter", system-ui, sans-serif;
-    background:#f1f5f9;
-    color:#0f172a;
-    font-size:16px;
-    line-height:1.6;
-    min-height:100vh;
+  :root{
+    --ink:#1b2436;
+    --ink-soft:#414a5c;
+    --paper:#edece5;
+    --surface:#fbfaf7;
+    --accent:#7a2e37;
+    --line:rgba(27,36,54,.13);
+    --line-strong:rgba(27,36,54,.22);
+    --display:"Fraunces", Georgia, "Times New Roman", serif;
+    --body:"Spectral", Georgia, serif;
+    --mono:"IBM Plex Mono", ui-monospace, "SFMono-Regular", monospace;
   }
-
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  html{ scroll-behavior:smooth; scroll-padding-top:1.5rem; }
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--body);
+    font-size:1.1875rem;
+    line-height:1.78;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
   body::before{
     content:"";
     position:fixed;
-    inset:0;
-    background:
-      radial-gradient(ellipse 700px 500px at 0% 0%,   rgba(37,99,235,.11) 0%, transparent 65%),
-      radial-gradient(ellipse 600px 400px at 100% 100%, rgba(5,150,105,.09) 0%, transparent 65%),
-      radial-gradient(ellipse 500px 300px at 60% 40%,  rgba(217,119,6,.07) 0%, transparent 65%);
-    pointer-events:none;
-    z-index:0;
+    inset:0 0 auto 0;
+    height:4px;
+    background:linear-gradient(90deg,var(--accent) 0%,var(--accent) 34%,var(--ink) 34%,var(--ink) 100%);
+    z-index:50;
   }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 22px 72px; }
 
-  .container{
-    position:relative;
-    z-index:1;
-    max-width:680px;
-    margin:0 auto;
-    padding:28px 18px 52px;
-  }
+  a{ color:inherit; text-decoration:none; }
+  a:focus-visible{ outline:3px solid var(--accent); outline-offset:4px; }
 
-  /* ===== HERO ===== */
-  .hero{
-    text-align:center;
-    padding:32px 0 28px;
-  }
-
-  .hero h1{
-    font-family:"Fraunces", Georgia, serif;
-    font-size:clamp(2rem,7vw,3rem);
-    font-weight:700;
-    line-height:1.05;
-    letter-spacing:-.02em;
-    background:linear-gradient(135deg, #2563eb 0%, #059669 60%, #d97706 100%);
-    -webkit-background-clip:text;
-    -webkit-text-fill-color:transparent;
-    background-clip:text;
-    margin-bottom:10px;
-  }
-
-  .hero p{
-    font-size:14px;
-    color:#475569;
-  }
-
-  /* ===== BOTÃO MEU GRUPO ===== */
-  .grupo-btn{
-    display:flex;
-    align-items:center;
-    gap:14px;
-    text-decoration:none;
-    background:linear-gradient(135deg, #2563eb, #7c3aed);
-    color:#fff;
-    border-radius:18px;
-    padding:18px 22px;
-    margin:0 0 28px;
-    box-shadow:0 8px 24px rgba(37,99,235,.35);
-    transition:transform .2s cubic-bezier(.2,.7,.2,1), box-shadow .2s;
-    position:relative;
-    overflow:hidden;
-  }
-  .grupo-btn::before{
-    content:"";
-    position:absolute;
-    inset:0;
-    background:linear-gradient(160deg, rgba(255,255,255,.15) 0%, transparent 55%);
-    pointer-events:none;
-  }
-  .grupo-btn:hover{
-    transform:translateY(-3px);
-    box-shadow:0 14px 32px rgba(37,99,235,.45);
-  }
-  .grupo-btn .gb-icon{
-    width:52px; height:52px;
-    border-radius:14px;
-    background:rgba(255,255,255,.2);
-    border:1px solid rgba(255,255,255,.3);
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    font-size:26px;
-    flex-shrink:0;
-  }
-  .grupo-btn .gb-text{
-    display:flex;
-    flex-direction:column;
-    gap:2px;
-  }
-  .grupo-btn .gb-label{
-    font-size:11px;
-    font-weight:700;
-    letter-spacing:.18em;
-    text-transform:uppercase;
-    opacity:.8;
-  }
-  .grupo-btn .gb-nome{
-    font-family:"Fraunces", Georgia, serif;
-    font-size:1.25rem;
-    font-weight:600;
-    line-height:1.1;
-  }
-  .grupo-btn .gb-chev{
-    margin-left:auto;
-    font-size:20px;
-    font-weight:900;
-    opacity:.6;
-    flex-shrink:0;
-  }
-
-  /* ===== DIVISOR ===== */
-  .section-label{
+  /* Cabeçalho da atividade */
+  .masthead{ padding:56px 0 30px; border-bottom:1px solid var(--line-strong); }
+  .eyebrow{
     display:flex;
     align-items:center;
     gap:12px;
-    margin-bottom:16px;
-  }
-  .section-label span{
-    font-size:11px;
-    font-weight:700;
-    letter-spacing:.2em;
+    font:600 .75rem/1.6 var(--mono);
+    letter-spacing:.18em;
     text-transform:uppercase;
-    color:#475569;
-    white-space:nowrap;
+    color:var(--accent);
+    margin-bottom:18px;
   }
-  .section-label::after{
-    content:"";
-    flex:1;
-    height:1px;
-    background:rgba(15,23,42,.1);
+  .eyebrow::before{ content:""; width:26px; height:2px; background:currentColor; flex:none; }
+  .eyebrow a:hover{ text-decoration:underline; text-underline-offset:4px; }
+  .activity{ white-space:nowrap; }
+  .activity::before{ content:"·"; margin-right:12px; color:var(--line-strong); }
+  h1{
+    font:500 clamp(2.2rem, 6.5vw, 3.8rem)/1.06 var(--display);
+    letter-spacing:-.02em;
+    overflow-wrap:anywhere;
   }
-
-  /* ===== TABELA DE CRITÉRIOS ===== */
-  .criterios{
-    background:#fff;
-    border-radius:18px;
-    overflow:hidden;
-    border:1px solid rgba(15,23,42,.08);
-    box-shadow:0 4px 16px rgba(15,23,42,.08);
-    margin-bottom:28px;
-  }
-
-  .crit-head{
-    display:grid;
-    grid-template-columns:1fr 2fr 88px;
-    background:linear-gradient(135deg, #059669, #047857);
-    color:#fff;
-  }
-  .crit-head div{
-    padding:11px 16px;
-    font-size:11px;
-    font-weight:800;
-    letter-spacing:.15em;
-    text-transform:uppercase;
-  }
-  .crit-head div:not(:last-child){ border-right:1px solid rgba(255,255,255,.2); }
-  .crit-head .ch-pts{ text-align:right; }
-
-  .crit-row{
-    display:grid;
-    grid-template-columns:1fr 2fr 88px;
-    border-top:1px solid rgba(15,23,42,.07);
-  }
-  .crit-row:nth-child(even){ background:#f8fafc; }
-  .crit-row.total{
-    background:linear-gradient(90deg, rgba(5,150,105,.08), rgba(5,150,105,.04));
-    border-top:2px solid rgba(5,150,105,.3);
-  }
-
-  .crit-row div{
-    padding:13px 16px;
-    font-size:13px;
-    line-height:1.45;
-    display:flex;
-    align-items:center;
-  }
-  .crit-row div:not(:last-child){ border-right:1px solid rgba(15,23,42,.07); }
-
-  .crit-nome{
-    font-weight:700;
-    color:#0f172a;
-  }
-  .crit-desc{ color:#475569; }
-  .crit-pts{
-    font-weight:800;
-    color:#059669;
-    justify-content:flex-end;
-    font-variant-numeric:tabular-nums;
-  }
-  .crit-row.total .crit-nome{ color:#047857; font-weight:900; }
-  .crit-row.total .crit-pts{ font-size:15px; color:#047857; }
-
-  /* ===== LISTA DE APRESENTAÇÕES ===== */
-  /* paleta de 10 cores */
-  --cc:();
-
-  .list{
-    display:flex;
-    flex-direction:column;
-    gap:8px;
-  }
-
-  .item{
-    display:flex;
-    align-items:center;
-    text-decoration:none;
-    background:#fff;
-    border-radius:14px;
-    border:1px solid rgba(15,23,42,.08);
-    color:#0f172a;
-    overflow:hidden;
-    box-shadow:0 2px 8px rgba(15,23,42,.06);
-    transition:transform .18s cubic-bezier(.2,.7,.2,1), box-shadow .18s;
-    opacity:0;
-    transform:translateY(10px);
-    animation:fadeUp .4s ease forwards;
-  }
-  .item:hover{
-    transform:translateY(-2px);
-    box-shadow:0 8px 22px rgba(15,23,42,.13);
-  }
-
-  .item-num{
-    width:52px;
-    min-height:62px;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    font-size:14px;
-    font-weight:800;
-    color:#fff;
-    flex-shrink:0;
-  }
-
-  .item-text{
-    flex:1;
-    padding:14px 16px;
-    font-size:14px;
-    font-weight:600;
-    line-height:1.4;
-    color:#0f172a;
-  }
-
-  .item-chev{
-    padding-right:16px;
-    font-size:16px;
-    font-weight:900;
-    color:rgba(15,23,42,.22);
-    flex-shrink:0;
-    transition:transform .2s, color .2s;
-  }
-  .item:hover .item-chev{
-    color:rgba(15,23,42,.5);
-    transform:translateX(3px);
-  }
-
-  /* 10 cores */
-  .n1  { border-left:3px solid #2563eb; } .n1  .item-num{ background:linear-gradient(160deg,#2563eb,#1d4ed8); }
-  .n2  { border-left:3px solid #7c3aed; } .n2  .item-num{ background:linear-gradient(160deg,#7c3aed,#6d28d9); }
-  .n3  { border-left:3px solid #dc2626; } .n3  .item-num{ background:linear-gradient(160deg,#dc2626,#b91c1c); }
-  .n4  { border-left:3px solid #059669; } .n4  .item-num{ background:linear-gradient(160deg,#059669,#047857); }
-  .n5  { border-left:3px solid #d97706; } .n5  .item-num{ background:linear-gradient(160deg,#d97706,#b45309); }
-  .n6  { border-left:3px solid #0891b2; } .n6  .item-num{ background:linear-gradient(160deg,#0891b2,#0e7490); }
-  .n7  { border-left:3px solid #be185d; } .n7  .item-num{ background:linear-gradient(160deg,#be185d,#9d174d); }
-  .n8  { border-left:3px solid #16a34a; } .n8  .item-num{ background:linear-gradient(160deg,#16a34a,#15803d); }
-  .n9  { border-left:3px solid #9333ea; } .n9  .item-num{ background:linear-gradient(160deg,#9333ea,#7e22ce); }
-  .n10 { border-left:3px solid #ea580c; } .n10 .item-num{ background:linear-gradient(160deg,#ea580c,#c2410c); }
-
-  /* delays */
-  .item:nth-child(1) { animation-delay:.04s; }
-  .item:nth-child(2) { animation-delay:.08s; }
-  .item:nth-child(3) { animation-delay:.12s; }
-  .item:nth-child(4) { animation-delay:.16s; }
-  .item:nth-child(5) { animation-delay:.20s; }
-  .item:nth-child(6) { animation-delay:.24s; }
-  .item:nth-child(7) { animation-delay:.28s; }
-  .item:nth-child(8) { animation-delay:.32s; }
-  .item:nth-child(9) { animation-delay:.36s; }
-  .item:nth-child(10){ animation-delay:.40s; }
-
-  @keyframes fadeUp{
-    to{ opacity:1; transform:none; }
-  }
-
-  /* ===== VOLTAR ===== */
-  .back{
-    margin-top:28px;
-    text-align:center;
-  }
-  .back a{
+  .subtitle{ color:var(--ink-soft); font-size:1.25rem; line-height:1.45; margin-top:12px; }
+  .actions{ display:flex; flex-wrap:wrap; gap:12px; margin-top:24px; }
+  .btn{
     display:inline-flex;
     align-items:center;
-    gap:8px;
-    text-decoration:none;
-    background:#fff;
-    border:1px solid rgba(15,23,42,.1);
-    border-radius:12px;
-    padding:14px 28px;
-    font-weight:700;
-    font-size:14px;
-    color:#0f172a;
-    box-shadow:0 2px 8px rgba(15,23,42,.06);
-    transition:transform .18s, box-shadow .18s;
+    justify-content:center;
+    gap:11px;
+    padding:12px 18px;
+    border:1px solid var(--line-strong);
+    border-radius:4px;
+    background:var(--surface);
+    font:500 .875rem/1.5 var(--mono);
+    letter-spacing:.04em;
+    text-transform:uppercase;
+    box-shadow:0 8px 22px -12px rgba(27,36,54,.5);
   }
-  .back a:hover{
-    transform:translateY(-2px);
-    box-shadow:0 8px 20px rgba(15,23,42,.12);
-  }
+  .btn svg{ width:20px; height:20px; color:var(--accent); flex:none; }
+  .btn.primary{ background:var(--ink); color:#fff; border-color:transparent; }
+  .primary svg{ color:inherit; }
+  .btn:hover{ color:var(--accent); border-color:var(--accent); }
+  .primary:hover{ color:#fff; background:var(--accent); }
 
-  @media (max-width:480px){
-    .crit-head, .crit-row{ grid-template-columns:1fr 2fr 72px; }
-    .item-text{ font-size:13px; }
-    .hero h1{ font-size:1.8rem; }
+  /* Seções e critérios de avaliação */
+  section{ padding-top:30px; }
+  section + section{ margin-top:42px; border-top:1px solid var(--line-strong); }
+  h2{
+    display:flex;
+    align-items:baseline;
+    gap:16px;
+    font:500 clamp(1.5rem,4vw,2rem)/1.2 var(--display);
+    letter-spacing:-.01em;
+    margin-bottom:18px;
   }
-  @media (prefers-reduced-motion:reduce){
-    .item{ animation:none; opacity:1; transform:none; }
+  .num{ font:600 .9375rem/1.4 var(--mono); color:var(--accent); white-space:nowrap; }
+  table{
+    width:100%;
+    border:1px solid var(--line);
+    border-radius:6px;
+    border-spacing:0;
+    overflow:hidden;
+    background:var(--surface);
+    font-size:1.125rem;
+    line-height:1.45;
+    text-align:left;
+  }
+  th, td{ padding:13px 16px; vertical-align:middle; }
+  thead{
+    background:var(--ink);
+    color:var(--surface);
+    font:600 .8125rem/1.5 var(--mono);
+    letter-spacing:.1em;
+    text-transform:uppercase;
+  }
+  thead th{ padding-block:10px; }
+  thead th:first-child{ width:29%; }
+  thead th:last-child{ width:1%; text-align:right; }
+  tbody th, tfoot th{ font:600 1.0625rem/1.35 var(--display); }
+  tbody td{ color:var(--ink-soft); }
+  tr + tr > *{ border-top:1px solid var(--line); }
+  tbody tr:nth-child(even){ background:rgba(139,133,121,.05); }
+  .points{
+    font:600 .9375rem/1.5 var(--mono);
+    color:var(--accent);
+    white-space:nowrap;
+    text-align:right;
+  }
+  tfoot{ background:rgba(122,46,55,.07); }
+  tfoot > tr > *{ border-top:1px solid var(--line-strong); color:var(--accent); }
+  tfoot .points{ font-size:1.0625rem; }
+
+  /* Casos para apresentação */
+  .cases{ list-style:none; display:grid; gap:5px; }
+  .item{
+    display:grid;
+    grid-template-columns:52px minmax(0,1fr) 38px;
+    align-items:center;
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius:6px;
+    overflow:hidden;
+  }
+  .item-num{
+    align-self:stretch;
+    display:grid;
+    place-items:center;
+    min-height:62px;
+    background:rgba(122,46,55,.05);
+    border-right:1px solid var(--line);
+    color:var(--accent);
+    font:600 .9375rem/1 var(--mono);
+  }
+  .item-text{
+    padding:15px 18px;
+    font:500 1.125rem/1.35 var(--display);
+    overflow-wrap:anywhere;
+  }
+  .item::after{
+    content:"";
+    justify-self:center;
+    width:9px;
+    height:9px;
+    border:solid var(--accent);
+    border-width:2px 2px 0 0;
+    transform:rotate(45deg);
+    margin-right:10px;
+  }
+  .item:hover, .item:focus-visible, .back:hover{
+    border-color:var(--accent);
+    color:var(--accent);
+  }
+  .item:hover .item-num, .item:focus-visible .item-num{ background:var(--accent); color:white; }
+  .back{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    margin-top:48px;
+    padding:18px 22px;
+    background:var(--surface);
+    border:1px solid var(--line-strong);
+    border-radius:6px;
+    font:500 .875rem/1.5 var(--mono);
+    letter-spacing:.02em;
+  }
+  .back span{ color:var(--accent); font-size:1.125rem; }
+
+  /* Em telas estreitas, cada descrição fica abaixo do título e da nota. */
+  @media screen and (max-width:42rem){
+    .wrap{ padding:0 17px 48px; }
+    .masthead{ padding:40px 0 24px; }
+    .eyebrow{ flex-wrap:wrap; gap:5px 10px; letter-spacing:.1em; }
+    .eyebrow::before{ display:none; }
+    .activity::before{ display:none; }
+    .eyebrow a{ flex-basis:100%; }
+    .activity{ color:var(--ink-soft); }
+    .subtitle{ font-size:1.125rem; }
+    h2{ gap:10px; }
+    section + section{ margin-top:32px; }
+    table, thead, tbody, tfoot{ display:block; }
+    tr{ display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:baseline; padding:14px; gap:6px 12px; }
+    thead tr{ padding-block:10px; }
+    thead th:first-child, thead th:last-child{ width:auto; }
+    thead th:nth-child(2){ position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+    th, td, thead th{ padding:0; }
+    tr + tr > *, tfoot > tr > *{ border:0; }
+    tr + tr, tfoot{ border-top:1px solid var(--line); }
+    tbody td:not(.points){ grid-column:1 / -1; grid-row:2; font-size:1.0625rem; }
+    .points{ grid-column:2; grid-row:1; }
+    .item{ grid-template-columns:42px minmax(0,1fr) 28px; }
+    .item-text{ padding:14px 12px; font-size:1.0625rem; }
+    .back{ padding:14px; margin-top:32px; }
+  }
+  @media screen and (max-width:26rem){
+    .actions{ gap:10px; }
+    .btn{ width:100%; }
+  }
+  @media (prefers-reduced-motion:no-preference){
+    .btn, .item, .item-num, .back{ transition:background-color .2s, border-color .2s, color .2s; }
+  }
+  @media (prefers-reduced-motion:reduce){ html{ scroll-behavior:auto; } }
+  @media print{
+    body, thead{ background:white; color:black; }
+    body::before, .actions, .back, .item::after{ display:none; }
+    .wrap{ max-width:none; padding:0; }
+    .masthead{ padding:0 0 16px; }
+    .item{ grid-template-columns:44px 1fr; }
+    h2{ break-after:avoid; }
+    tr, li{ break-inside:avoid; }
   }
 </style>
 </head>
+
 <body>
-<div class="container">
-
-  <!-- HERO -->
-  <div class="hero">
+<main class="wrap">
+  <header class="masthead">
+    <p class="eyebrow">
+      <a href="../index.html">Prática Jurídica Trabalhista</a>
+      <span class="activity">Atividade 03</span>
+    </p>
     <h1>Apresentações</h1>
-    <p>Prática Jurídica Trabalhista · Precedentes do STF na Área Trabalhista</p>
-  </div>
+    <p class="subtitle">Precedentes do STF na Área Trabalhista</p>
 
-  <!-- MEU GRUPO -->
-  <a class="grupo-btn"
-     href="https://drive.google.com/file/d/1ev15Mkv1vtKhWsAeYIicPhZeSpxbIK_W/view?usp=sharing"
-     target="_blank" rel="noopener">
-    <div class="gb-icon">👥</div>
-    <div class="gb-text">
-      <span class="gb-label">Acesse os materiais</span>
-      <span class="gb-nome">Meu Grupo</span>
-    </div>
-    <div class="gb-chev">›</div>
-  </a>
+    <nav class="actions" aria-label="Materiais e casos">
+      <a class="btn primary" href="https://drive.google.com/file/d/1ev15Mkv1vtKhWsAeYIicPhZeSpxbIK_W/view?usp=sharing"
+         target="_blank" rel="noopener" title="Acesse os materiais do seu grupo no Google Drive"
+         aria-label="Meu Grupo — Acesse os materiais em uma nova aba">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+          <circle cx="9" cy="8" r="3.5"/>
+          <path d="M2 20v-1.5C2 16 4 14 6.5 14h5C14 14 16 16 16 18.5V20M16 5a3.5 3.5 0 0 1 0 6.5M18 14.5c2.5.5 4 2 4 4V20"/>
+        </svg>
+        Meu Grupo
+      </a>
+      <a class="btn" href="#casos">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <path d="M3 6h1m4 0h13M3 12h1m4 0h13M3 18h1m4 0h13"/>
+        </svg>
+        Ver os 10 casos
+      </a>
+    </nav>
+  </header>
 
-  <!-- CRITÉRIOS -->
-  <div class="section-label"><span>Critérios de avaliação</span></div>
+  <section aria-labelledby="criterios">
+    <h2 id="criterios"><span class="num" aria-hidden="true">§ 1</span> Critérios de avaliação</h2>
+    <table aria-labelledby="criterios">
+      <thead>
+        <tr>
+          <th scope="col">Critério</th>
+          <th scope="col">Descrição</th>
+          <th scope="col">Pontos</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Domínio do conteúdo</th>
+          <td>Demonstra segurança, não lê apenas os slides e explica os conceitos com clareza.</td>
+          <td class="points">1,0 pt</td>
+        </tr>
+        <tr>
+          <th scope="row">Organização e tempo</th>
+          <td>A apresentação tem início, meio e fim. O grupo demonstra controle do tempo.</td>
+          <td class="points">1,0 pt</td>
+        </tr>
+        <tr>
+          <th scope="row">Recursos visuais</th>
+          <td>Material de apoio criativo, sem excesso de texto e relevante ao tema.</td>
+          <td class="points">1,0 pt</td>
+        </tr>
+        <tr>
+          <th scope="row">Postura e oratória</th>
+          <td>Tom de voz adequado, contato visual com a turma e uso correto do tempo.</td>
+          <td class="points">1,0 pt</td>
+        </tr>
+        <tr>
+          <th scope="row">Resposta à arguição</th>
+          <td>Capacidade de responder dúvidas após a apresentação, com fundamentação.</td>
+          <td class="points">1,0 pt</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <th scope="row" colspan="2">Total</th>
+          <td class="points">5,0 pts</td>
+        </tr>
+      </tfoot>
+    </table>
+  </section>
 
-  <div class="criterios">
-    <div class="crit-head">
-      <div>Critério</div>
-      <div>Descrição</div>
-      <div class="ch-pts">Pontos</div>
-    </div>
+  <section aria-labelledby="casos">
+    <h2 id="casos" tabindex="-1"><span class="num" aria-hidden="true">§ 2</span> Casos para apresentação</h2>
+    <ol class="cases">
+      <li>
+        <a class="item" href="01-apresentacao/index.html">
+          <span class="item-num">01</span>
+          <span class="item-text">Contribuição assistencial a empregados não sindicalizados</span>
+        </a>
+      </li>
+      <li>
+        <a class="item" href="02-apresentacao/index.html">
+          <span class="item-num">02</span>
+          <span class="item-text">Inclusão de empresas do mesmo grupo na fase de execução</span>
+        </a>
+      </li>
+      <li>
+        <a class="item" href="03-apresentacao/index.html">
+          <span class="item-num">03</span>
+          <span class="item-text">Prova sobre a fiscalização de terceirizados por ente público</span>
+        </a>
+      </li>
+      <li>
+        <a class="item" href="04-apresentacao/index.html">
+          <span class="item-num">04</span>
+          <span class="item-text">Vínculo de emprego com pessoa jurídica</span>
+        </a>
+      </li>
+      <li>
+        <a class="item" href="05-apresentacao/index.html">
+          <span class="item-num">05</span>
+          <span class="item-text">Vínculo empregatício de motorista de aplicativo</span>
+        </a>
+      </li>
+      <li>
+        <a class="item" href="06-apresentacao/index.html">
+          <span class="item-num">06</span>
+          <span class="item-text">Equiparação entre terceirizados e empregados da contratante</span>
+        </a>
+      </li>
+      <li>
+        <a class="item" href="07-apresentacao/index.html">
+          <span class="item-num">07</span>
+          <span class="item-text">Responsabilização do empregador por acidentes de trabalho</span>
+        </a>
+      </li>
+      <li>
+        <a class="item" href="08-apresentacao/index.html">
+          <span class="item-num">08</span>
+          <span class="item-text">Despedida imotivada de empregados de Empresa Pública</span>
+        </a>
+      </li>
+      <li>
+        <a class="item" href="09-apresentacao/index.html">
+          <span class="item-num">09</span>
+          <span class="item-text">Responsabilização por danos e doenças ocupacionais</span>
+        </a>
+      </li>
+      <li>
+        <a class="item" href="10-apresentacao/index.html">
+          <span class="item-num">10</span>
+          <span class="item-text">Salário-maternidade para mãe não gestante</span>
+        </a>
+      </li>
+    </ol>
+  </section>
 
-    <div class="crit-row">
-      <div class="crit-nome">Domínio do conteúdo</div>
-      <div class="crit-desc">Demonstra segurança, não lê apenas os slides e explica os conceitos com clareza.</div>
-      <div class="crit-pts">1,0 pt</div>
-    </div>
-    <div class="crit-row">
-      <div class="crit-nome">Organização e tempo</div>
-      <div class="crit-desc">A apresentação tem início, meio e fim. O grupo demonstra controle do tempo.</div>
-      <div class="crit-pts">1,0 pt</div>
-    </div>
-    <div class="crit-row">
-      <div class="crit-nome">Recursos visuais</div>
-      <div class="crit-desc">Material de apoio criativo, sem excesso de texto e relevante ao tema.</div>
-      <div class="crit-pts">1,0 pt</div>
-    </div>
-    <div class="crit-row">
-      <div class="crit-nome">Postura e oratória</div>
-      <div class="crit-desc">Tom de voz adequado, contato visual com a turma e uso correto do tempo.</div>
-      <div class="crit-pts">1,0 pt</div>
-    </div>
-    <div class="crit-row">
-      <div class="crit-nome">Resposta à arguição</div>
-      <div class="crit-desc">Capacidade de responder dúvidas após a apresentação, com fundamentação.</div>
-      <div class="crit-pts">1,0 pt</div>
-    </div>
-    <div class="crit-row total">
-      <div class="crit-nome">Total</div>
-      <div class="crit-desc"></div>
-      <div class="crit-pts">5,0 pts</div>
-    </div>
-  </div>
-
-  <!-- LISTA -->
-  <div class="section-label"><span>Casos para apresentação</span></div>
-
-  <div class="list">
-    <a class="item n1"  href="01-apresentacao/index.html"><div class="item-num">01</div><div class="item-text">Contribuição assistencial a empregados não sindicalizados</div><div class="item-chev">›</div></a>
-    <a class="item n2"  href="02-apresentacao/index.html"><div class="item-num">02</div><div class="item-text">Inclusão de empresas do mesmo grupo na fase de execução</div><div class="item-chev">›</div></a>
-    <a class="item n3"  href="03-apresentacao/index.html"><div class="item-num">03</div><div class="item-text">Prova sobre a fiscalização de terceirizados por ente público</div><div class="item-chev">›</div></a>
-    <a class="item n4"  href="04-apresentacao/index.html"><div class="item-num">04</div><div class="item-text">Vínculo de emprego com pessoa jurídica</div><div class="item-chev">›</div></a>
-    <a class="item n5"  href="05-apresentacao/index.html"><div class="item-num">05</div><div class="item-text">Vínculo empregatício de motorista de aplicativo</div><div class="item-chev">›</div></a>
-    <a class="item n6"  href="06-apresentacao/index.html"><div class="item-num">06</div><div class="item-text">Equiparação entre terceirizados e empregados da contratante</div><div class="item-chev">›</div></a>
-    <a class="item n7"  href="07-apresentacao/index.html"><div class="item-num">07</div><div class="item-text">Responsabilização do empregador por acidentes de trabalho</div><div class="item-chev">›</div></a>
-    <a class="item n8"  href="08-apresentacao/index.html"><div class="item-num">08</div><div class="item-text">Despedida imotivada de empregados de Empresa Pública</div><div class="item-chev">›</div></a>
-    <a class="item n9"  href="09-apresentacao/index.html"><div class="item-num">09</div><div class="item-text">Responsabilização por danos e doenças ocupacionais</div><div class="item-chev">›</div></a>
-    <a class="item n10" href="10-apresentacao/index.html"><div class="item-num">10</div><div class="item-text">Salário-maternidade para mãe não gestante</div><div class="item-chev">›</div></a>
-  </div>
-
-  <div class="back">
-    <a href="../index.html">← Voltar ao índice da disciplina</a>
-  </div>
-
-</div>
+  <a class="back" href="../index.html"><span aria-hidden="true">←</span> Voltar ao índice da disciplina</a>
+</main>
 </body>
 </html>
