@@ -1,0 +1,187 @@
+/* Prática Jurídica Trabalhista — apresentações dos dez casos */
+:root{
+  --ink:#1b2436;
+  --ink-soft:#414a5c;
+  --paper:#edece5;
+  --surface:#fbfaf7;
+  --accent:#7a2e37;
+  --line:rgba(27,36,54,.13);
+  --line-strong:rgba(27,36,54,.22);
+  --display:"Fraunces", Georgia, "Times New Roman", serif;
+  --body:"Spectral", Georgia, serif;
+  --mono:"IBM Plex Mono", ui-monospace, "SFMono-Regular", monospace;
+}
+*{ box-sizing:border-box; margin:0; padding:0; }
+html{ scroll-behavior:smooth; scroll-padding-top:1.5rem; }
+body{
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--body);
+  font-size:1.1875rem;
+  line-height:1.78;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+body::before{
+  content:"";
+  position:fixed;
+  inset:0 0 auto 0;
+  height:4px;
+  background:linear-gradient(90deg,var(--accent) 0%,var(--accent) 34%,var(--ink) 34%,var(--ink) 100%);
+  z-index:50;
+}
+.wrap{ max-width:760px; margin:0 auto; padding:0 22px 72px; }
+
+a{ color:inherit; text-decoration:none; }
+a:focus-visible{ outline:3px solid var(--accent); outline-offset:4px; }
+
+/* Cabeçalho do caso */
+.masthead{ padding:56px 0 30px; border-bottom:1px solid var(--line-strong); }
+.eyebrow{
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:6px 12px;
+  font:600 .75rem/1.6 var(--mono);
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--accent);
+  margin-bottom:18px;
+}
+.eyebrow::before{ content:""; width:26px; height:2px; background:currentColor; flex:none; }
+.eyebrow a:hover{ text-decoration:underline; text-underline-offset:4px; }
+.trail{ display:inline-flex; align-items:baseline; flex-wrap:wrap; gap:4px 12px; }
+.trail::before, .number::before{ content:"·"; color:var(--line-strong); }
+.number::before{ margin-right:12px; }
+.number{ white-space:nowrap; }
+h1{
+  font:500 clamp(1.7rem,6.5vw,3.05rem)/1.11 var(--display);
+  letter-spacing:-.02em;
+  text-wrap:balance;
+  overflow-wrap:anywhere;
+}
+.actions{ display:flex; flex-wrap:wrap; gap:12px; margin-top:24px; }
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:11px;
+  padding:12px 18px;
+  border:1px solid var(--line-strong);
+  border-radius:4px;
+  background:var(--surface);
+  font:500 .875rem/1.5 var(--mono);
+  letter-spacing:.04em;
+  text-transform:uppercase;
+  box-shadow:0 8px 22px -12px rgba(27,36,54,.5);
+}
+.btn svg{ width:20px; height:20px; color:var(--accent); flex:none; }
+.btn.primary{ background:var(--ink); color:#fff; border-color:transparent; }
+.primary svg{ color:inherit; }
+.btn:hover{ color:var(--accent); border-color:var(--accent); }
+.primary:hover{ color:#fff; background:var(--accent); }
+
+/* Texto do processo */
+.reading{
+  color:var(--ink-soft);
+  font-size:clamp(1.125rem, 1rem + .5vw, 1.25rem);
+  line-height:1.67;
+  overflow-wrap:anywhere;
+  text-wrap:pretty;
+}
+.reading > p:first-child, section{ margin-top:30px; }
+.reading > section:not(:first-child){ padding-top:28px; border-top:1px solid var(--line-strong); }
+.reading p + p, .reading ul + p, .reading p + ul{ margin-top:16px; }
+.reading strong{ color:var(--ink); font-weight:600; }
+.reading ul{ padding-left:1.2em; }
+.reading li{ padding-left:.3em; }
+.reading li + li{ margin-top:12px; }
+.reading li::marker{ color:var(--accent); }
+.reading .roman{ list-style:none; padding:0; }
+.roman li{ padding-left:1.85em; text-indent:-1.85em; }
+.roman span{ display:inline-block; width:1.85em; text-indent:0; font-weight:600; color:var(--accent); }
+h2{
+  display:flex;
+  align-items:baseline;
+  gap:16px;
+  color:var(--ink);
+  font:500 clamp(1.45rem,4vw,2rem)/1.2 var(--display);
+  letter-spacing:-.01em;
+  text-wrap:balance;
+  margin-bottom:18px;
+}
+.num{ flex:none; font:600 .9375rem/1.4 var(--mono); color:var(--accent); }
+.tese, .note{
+  background:var(--surface);
+  border-left:3px solid var(--accent);
+  border-radius:0 5px 5px 0;
+  padding:20px 24px;
+  margin-top:22px;
+  color:var(--ink);
+}
+.tese{ font:400 1.05em/1.55 var(--display); }
+.tese > strong:first-child, .note > strong:first-child{
+  display:block;
+  font:600 .875rem/1.5 var(--mono);
+  letter-spacing:.03em;
+  color:var(--accent);
+  margin-bottom:9px;
+}
+.tese > strong:first-child + br, .note > strong:first-child + br{ display:none; }
+
+.back{
+  display:flex;
+  align-items:center;
+  gap:14px;
+  margin-top:48px;
+  padding:18px 22px;
+  background:var(--surface);
+  border:1px solid var(--line-strong);
+  border-radius:6px;
+  font:500 .875rem/1.5 var(--mono);
+  letter-spacing:.02em;
+}
+.back span{ color:var(--accent); font-size:1.125rem; }
+
+.back:hover{ color:var(--accent); border-color:var(--accent); }
+
+@media (max-width:42rem){
+  .wrap{ padding:0 17px 48px; }
+  .masthead{ padding:40px 0 24px; }
+  .eyebrow{ flex-direction:column; align-items:flex-start; gap:5px; letter-spacing:.1em; }
+  .eyebrow::before, .trail::before{ display:none; }
+  .trail{ gap:3px 8px; }
+  .number::before{ margin-right:8px; }
+  .number{ color:var(--ink-soft); }
+  h2{ gap:10px; margin-bottom:14px; }
+  .reading > p:first-child, section{ margin-top:24px; }
+  .reading > section:not(:first-child){ padding-top:22px; }
+  .tese, .note{ padding:15px 16px; }
+  .back{ padding:14px; margin-top:32px; }
+}
+@media (max-width:26rem){
+  .actions{ gap:10px; }
+  .btn{ width:100%; }
+}
+@media (max-width:19rem){
+  .wrap{ padding-inline:12px; }
+  h1{ font-size:1.45rem; }
+  h2{ font-size:1.25rem; gap:8px; }
+  .trail{ font-size:.75rem; letter-spacing:.04em; gap:0 5px; }
+  .number::before{ margin-right:5px; }
+  .btn{ padding-inline:12px; }
+}
+@media (prefers-reduced-motion:no-preference){
+  .btn, .back{ transition:background-color .2s, border-color .2s, color .2s; }
+}
+@media (prefers-reduced-motion:reduce){ html{ scroll-behavior:auto; } }
+@media print{
+  body, .reading{ background:white; color:black; font-size:12pt; line-height:1.5; }
+  body::before, .actions, .back{ display:none; }
+  .wrap{ max-width:none; padding:0; }
+  .masthead{ padding:0 0 12pt; }
+  h1{ font-size:22pt; }
+  h2{ font-size:16pt; break-after:avoid; }
+  .tese, .note, li{ break-inside:avoid; }
+  p{ orphans:3; widows:3; }
+}

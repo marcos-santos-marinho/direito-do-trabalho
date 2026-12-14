@@ -1,178 +1,60 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contribuição assistencial a empregados não sindicalizados</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Caso 01 | Contribuição assistencial a empregados não sindicalizados</title>
 
-  <style>
-    :root{
-      --bg:#f2f7ff;
-      --title:#1f4fd8;
-      --text:#0f172a;
-      --card:#ffffff;
-      --border:rgba(15,23,42,.14);
-      --shadow:0 10px 22px rgba(15,23,42,.08);
-      --green:#1f9a3c;
-    }
-
-    *{ box-sizing:border-box; }
-
-    body{
-      margin:0;
-      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
-      background:var(--bg);
-      color:var(--text);
-      font-size:18px;
-      line-height:1.75;
-    }
-
-    .wrap{
-      max-width: 920px;
-      margin:auto;
-      padding: 18px 16px 40px;
-    }
-
-    h1{
-      color:var(--title);
-      font-size:26px;
-      margin: 8px 0 14px;
-      letter-spacing: -.2px;
-    }
-
-    /* ===== BLOCO DOCUMENTOS ===== */
-    .docs{
-      display:flex;
-      flex-direction:column;
-      align-items:center;
-      gap:10px;
-      margin: 8px 0 18px;
-    }
-
-    .doc-link{
-      text-decoration:none;
-      color:var(--text);
-      display:flex;
-      flex-direction:column;
-      align-items:center;
-      gap:8px;
-    }
-
-    .doc-img{
-      width: 170px;
-      max-width: 70vw;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      box-shadow: var(--shadow);
-      display:block;
-    }
-
-    .doc-label{
-      font-weight: 900;
-      font-size: 12px;
-      letter-spacing: 1px;
-      opacity: .95;
-    }
-
-    /* ===== RESUMO ===== */
-    .box{
-      background: var(--card);
-      border: 2px solid rgba(31,154,60,.65);
-      border-radius: 18px;
-      box-shadow: 0 8px 18px rgba(15,23,42,.06);
-      padding: 16px;
-    }
-
-    .box h2{
-      margin: 0 0 10px;
-      font-size: 18px;
-      line-height:1.4;
-    }
-
-    .box p{
-      margin: 0 0 12px;
-      text-align: justify;
-    }
-
-    /* ===== VOLTAR ===== */
-    .back{
-      margin-top: 22px;
-      display:flex;
-      justify-content:center;
-    }
-
-    .back a{
-      display:inline-block;
-      padding: 16px 18px;
-      background:#fff;
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      text-decoration:none;
-      color:var(--text);
-      font-weight: 900;
-      box-shadow: var(--shadow);
-    }
-
-    @media (max-width:480px){
-      body{ font-size:17px; }
-      h1{ font-size:24px; }
-      .doc-img{ width: 150px; }
-    }
-  </style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&amp;family=Spectral:ital,wght@0,400;0,500;0,600;1,400&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../casos.css">
 </head>
 
 <body>
-  <div class="wrap">
+  <main class="wrap">
+    <header class="masthead">
+      <p class="eyebrow">
+        <a href="../../index.html">Prática Jurídica Trabalhista</a>
+        <span class="trail">
+          <a href="../index.html">Apresentações</a>
+          <span class="number">Caso 01 de 10</span>
+        </span>
+      </p>
+      <h1>Contribuição assistencial a empregados não sindicalizados</h1>
 
-    <h1>Contribuição assistencial a empregados não sindicalizados</h1>
+      <nav class="actions" aria-label="Documentos e casos">
+        <a class="btn primary" href="https://drive.google.com/drive/folders/1i6yIwYqNwCPrhZj7RTbe_UvykLmGaa9F?usp=sharing"
+           target="_blank" rel="noopener" title="Abrir a pasta deste caso no Google Drive"
+           aria-label="Documentos do caso 01 no Google Drive (abre em nova aba)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 18.5v-13A1.5 1.5 0 0 1 4.5 4H9l2.5 3h8A1.5 1.5 0 0 1 21 8.5V11M3 19l2.9-8H23l-3 8H3Z"/>
+          </svg>
+          Documentos
+        </a>
+        <a class="btn" href="../index.html#casos">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M3 6h1m4 0h13M3 12h1m4 0h13M3 18h1m4 0h13"/>
+          </svg>
+          Ver os 10 casos
+        </a>
+      </nav>
+    </header>
 
-    <!-- ✅ LINK PARA PASTA DO GOOGLE DRIVE (VÁRIOS ARQUIVOS) -->
-    <div class="docs">
-      <a class="doc-link"
-         href="https://drive.google.com/drive/folders/1i6yIwYqNwCPrhZj7RTbe_UvykLmGaa9F?usp=sharing"
-         target="_blank" rel="noopener">
+    <article class="reading" aria-label="Análise do caso 01">
+      <section aria-labelledby="secao-1">
+        <h2 id="secao-1"><span class="num" aria-hidden="true">§ 1</span> Resumo – ARE 1.018.459 (Tema 935 da Repercussão Geral)</h2>
+        <p>O processo teve origem em Ação Civil Pública proposta pelo Ministério Público do Trabalho, que questionou cláusulas de convenções coletivas firmadas por sindicatos profissional e patronais no Paraná. Essas cláusulas instituíam contribuições assistenciais e outras formas de custeio sindical impostas a empregados e empregadores não filiados, inclusive com financiamento direto do sindicato profissional pelas empresas.</p>
+        <p>Na Justiça do Trabalho, as cláusulas foram consideradas ilegais, por violarem a liberdade sindical (arts. 5º, XX, e 8º, V, da CF), bem como normas da Convenção nº 98 da OIT, que veda ingerência patronal na organização sindical. O entendimento foi mantido no TRT e no TST, com base no Precedente Normativo 119 e na OJ 17 da SDC/TST, que vedavam a cobrança de contribuições assistenciais de não filiados.</p>
+        <p>O sindicato profissional interpôs Recurso Extraordinário, alegando violação à autonomia coletiva e ao art. 513, “e”, da CLT. Em 2017, o Supremo Tribunal Federal, no julgamento do ARE 1.018.459, reconheceu a repercussão geral e reafirmou sua jurisprudência então dominante: era inconstitucional a cobrança compulsória de contribuição assistencial de trabalhadores não sindicalizados.</p>
+        <p>Posteriormente, contudo, no julgamento dos Embargos de Declaração, concluído em setembro de 2023, o STF revisou esse entendimento. Por maioria, fixou nova tese no Tema 935, passando a admitir a cobrança de contribuição assistencial de todos os empregados da categoria, inclusive não filiados, desde que assegurado o direito de oposição individual do trabalhador.</p>
+        <blockquote class="tese">
+          <strong>Tese fixada (vigente):</strong><br> “É constitucional a instituição, por acordo ou convenção coletivos, de contribuições assistenciais a serem impostas a todos os empregados da categoria, ainda que não sindicalizados, desde que assegurado o direito de oposição.”
+        </blockquote>
+      </section>
+    </article>
 
-        <img class="doc-img"
-             src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=60"
-             alt="Documentos no Google Drive" />
-
-        <div class="doc-label">DOCUMENTOS</div>
-      </a>
-    </div>
-
-    <div class="box">
-      <h2>📌 Resumo – ARE 1.018.459 (Tema 935 da Repercussão Geral)</h2>
-
-      <p>O processo teve origem em Ação Civil Pública proposta pelo Ministério Público do Trabalho, que questionou
-      cláusulas de convenções coletivas firmadas por sindicatos profissional e patronais no Paraná. Essas cláusulas
-      instituíam contribuições assistenciais e outras formas de custeio sindical impostas a empregados e empregadores
-      não filiados, inclusive com financiamento direto do sindicato profissional pelas empresas.</p>
-
-      <p>Na Justiça do Trabalho, as cláusulas foram consideradas ilegais, por violarem a liberdade sindical
-      (arts. 5º, XX, e 8º, V, da CF), bem como normas da Convenção nº 98 da OIT, que veda ingerência patronal
-      na organização sindical. O entendimento foi mantido no TRT e no TST, com base no Precedente Normativo 119
-      e na OJ 17 da SDC/TST, que vedavam a cobrança de contribuições assistenciais de não filiados.</p>
-
-      <p>O sindicato profissional interpôs Recurso Extraordinário, alegando violação à autonomia coletiva e ao
-      art. 513, “e”, da CLT. Em 2017, o Supremo Tribunal Federal, no julgamento do ARE 1.018.459, reconheceu
-      a repercussão geral e reafirmou sua jurisprudência então dominante: era inconstitucional a cobrança compulsória
-      de contribuição assistencial de trabalhadores não sindicalizados.</p>
-
-      <p>Posteriormente, contudo, no julgamento dos Embargos de Declaração, concluído em setembro de 2023,
-      o STF revisou esse entendimento. Por maioria, fixou nova tese no Tema 935, passando a admitir a cobrança
-      de contribuição assistencial de todos os empregados da categoria, inclusive não filiados, desde que assegurado
-      o direito de oposição individual do trabalhador.</p>
-
-      <div class="tese">
-        <strong>Tese fixada (vigente):</strong><br>
-        “É constitucional a instituição, por acordo ou convenção coletivos, de contribuições assistenciais a serem
-        impostas a todos os empregados da categoria, ainda que não sindicalizados, desde que assegurado o direito
-        de oposição.”
-      </div>
-    <div class="back">
-      <a href="../index.html">← Voltar ao índice dos processos</a>
-    </div>
-
-  </div>
+    <a class="back" href="../index.html#casos"><span aria-hidden="true">←</span> Voltar à lista de casos</a>
+  </main>
 </body>
 </html>
